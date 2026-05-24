@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Online Book Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOGIN PAGE -->
+
+<div class="container" id="loginPage">
+
+    <h1>Online Book Store</h1>
+
+    <h2>Login</h2>
+
+    <input type="text" placeholder="Enter Username">
+
+    <br><br>
+
+    <input type="password" placeholder="Enter Password">
+
+    <br><br>
+
+    <button onclick="showSearchPage()">
+        Login
+    </button>
+
+</div>
+
+<!-- SEARCH PAGE -->
+
+<div class="container" id="searchPage">
+
+    <h1>Search Your Book</h1>
+
+    <select id="bookSelect">
+
+        <option>Harry Potter</option>
+
+        <option>Atomic Habits</option>
+
+        <option>Wings of Fire</option>
+
+        <option>Rich Dad Poor Dad</option>
+
+    </select>
+
+    <br><br>
+
+    <button onclick="showDetailsPage()">
+        Search
+    </button>
+
+</div>
+
+<!-- DETAILS PAGE -->
+
+<div class="container" id="detailsPage">
+
+    <h1>Book Details</h1>
+
+    <img src="https://m.media-amazon.com/images/I/81YOuOGFCJL.jpg"
+    width="200">
+
+    <h2 id="bookName">Harry Potter</h2>
+
+    <p><b>Author:</b> J.K Rowling</p>
+
+    <p><b>Price:</b> ₹500</p>
+
+    <p><b>Rating:</b> 4.8 ⭐</p>
+
+    <p><b>Pages:</b> 350</p>
+
+    <p><b>Language:</b> English</p>
+
+    <button onclick="showPaymentPage()">
+        Buy Now
+    </button>
+
+</div>
+
+<!-- PAYMENT PAGE -->
+
+<div class="container" id="paymentPage">
+
+    <h1>Payment Options</h1>
+
+    <button onclick="orderSuccess()">
+        UPI
+    </button>
+
+    <br><br>
+
+    <button onclick="orderSuccess()">
+        Credit / Debit Card
+    </button>
+
+    <br><br>
+
+    <button onclick="orderSuccess()">
+        Cash on Delivery
+    </button>
+
+    <h2 id="successMessage"></h2>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
